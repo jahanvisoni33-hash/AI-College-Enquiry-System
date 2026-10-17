@@ -1,0 +1,1 @@
+const facultyMenu=document.querySelector('.faculty-nav .menu-toggle');const facultyNav=document.querySelector('.faculty-nav nav');if(facultyMenu&&facultyNav)facultyMenu.addEventListener('click',()=>{const open=facultyNav.classList.toggle('open');facultyMenu.setAttribute('aria-expanded',String(open));facultyMenu.textContent=open?'×':'☰'});

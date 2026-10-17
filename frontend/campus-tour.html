@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#092d20">
+  <title>Campus tour — ACNJ University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="tour.css">
+</head>
+<body class="tour-page">
+  <header class="tour-nav">
+    <a class="brand" href="index.html"><img src="assets/acnj-logo.png" alt="ACNJ University crest"><span>ACNJ <i>UNIVERSITY</i></span></a>
+    <div class="tour-nav-center"><span class="live-dot"></span> CAMPUS PHOTO TOUR</div>
+    <a href="index.html" class="exit-tour">Back to home <span>×</span></a>
+  </header>
+  <main class="tour-layout">
+    <aside class="tour-sidebar">
+      <div class="tour-kicker">A LOOK AROUND ACNJ</div>
+      <h1>Find your<br><em>place here.</em></h1>
+      <p>Explore a fictional ACNJ campus through real University of Oxford spaces and interiors.</p>
+      <nav class="stop-list" aria-label="Campus tour locations">
+        <button class="stop active" data-stop="exterior"><span>01</span><b>Campus grounds</b><small>Exterior · Oxford</small></button>
+        <button class="stop" data-stop="lobby"><span>02</span><b>Welcome lobby</b><small>Main building · Oxford</small></button>
+        <button class="stop" data-stop="classroom"><span>03</span><b>Lecture theatre</b><small>Learning wing · Oxford</small></button>
+        <button class="stop" data-stop="library"><span>04</span><b>Science library</b><small>Learning commons · Oxford</small></button>
+        <button class="stop" data-stop="lab"><span>05</span><b>Chemistry lab</b><small>Discovery wing · Oxford</small></button>
+        <button class="stop" data-stop="auditorium"><span>06</span><b>Lecture hall</b><small>Arts center · Oxford</small></button>
+      </nav>
+      <div class="tour-note"><span>✦</span> ACNJ is a fictional college concept. Oxford photos are shown as visual references.</div>
+    </aside>
+    <section class="tour-view" aria-label="Photo campus tour">
+      <div class="scene" id="scene" data-place="exterior">
+        <img class="scene-photo" id="scenePhoto" src="https://www.qeh.ox.ac.uk/sites/default/files/styles/mobile_large_banner/public/2023-07/About_banner.jpg.webp?itok=SOAdBz8I" alt="University of Oxford Queen Elizabeth House exterior">
+        <div class="photo-vignette"></div>
+        <img class="tour-logo" src="assets/acnj-logo.png" alt="ACNJ University logo">
+        <div class="scene-label"><span class="scene-dot"></span><span id="sceneType">01 · CAMPUS GROUNDS</span></div>
+        <div class="photo-heading"><small>ACNJ UNIVERSITY · CAMPUS TOUR</small><h2 id="sceneName">ACNJ University</h2><p id="sceneText">A first look at a fictional university inspired by Oxford’s historic academic architecture.</p></div>
+        <a class="photo-credit" id="photoCredit" href="https://www.qeh.ox.ac.uk/about-us" target="_blank" rel="noopener noreferrer">OXFORD UNIVERSITY · QUEEN ELIZABETH HOUSE · PHOTO ↗</a>
+        <div class="photo-counter" id="sceneCounter">01 / 06</div>
+        <div class="photo-actions"><button id="previousStop" aria-label="Previous location">←</button><button id="nextStop">Enter the welcome hall <span>→</span></button></div>
+      </div>
+      <div class="tour-controls"><span>PHOTO TOUR</span><button id="resetTour">↺ &nbsp;Restart tour</button></div>
+    </section>
+  </main>
+  <script src="tour.js"></script>
+</body>
+</html>
