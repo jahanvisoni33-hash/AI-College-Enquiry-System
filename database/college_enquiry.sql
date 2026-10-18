@@ -1,3 +1,5 @@
+CREATE DATABASE  IF NOT EXISTS `college_enquiry` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+USE `college_enquiry`;
 -- MySQL dump 10.13  Distrib 8.0.46, for Win64 (x86_64)
 --
 -- Host: localhost    Database: college_enquiry
@@ -202,7 +204,7 @@ CREATE TABLE `faqs` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
   `updated_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`faq_id`)
-) ENGINE=InnoDB AUTO_INCREMENT=16 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=22 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -211,7 +213,7 @@ CREATE TABLE `faqs` (
 
 LOCK TABLES `faqs` WRITE;
 /*!40000 ALTER TABLE `faqs` DISABLE KEYS */;
-INSERT INTO `faqs` VALUES (1,'What courses does ACNJ University offer?','ACNJ University offers undergraduate and postgraduate programs in Computer Science, Management, Commerce, Science and Arts and Humanities.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(2,'What is the duration of BCA?','The Bachelor of Computer Applications (BCA) program has a duration of 3 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(3,'What is the eligibility for BCA?','Candidates who have completed 10+2 or an equivalent examination from a recognized board are eligible to apply for BCA.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(4,'How can I apply for admission?','Students can apply through the ACNJ University admission portal by completing the online application form and submitting the required documents.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(5,'What documents are required for admission?','Generally, applicants need their Class 10 and Class 12 certificates, identity proof and passport-size photographs. Additional documents may be required depending on the program.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(6,'Does ACNJ University provide hostel facilities?','Yes, ACNJ University provides hostel facilities for eligible students, subject to availability.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(7,'Does the university have a library?','Yes, ACNJ University has a central library with textbooks, reference materials, journals and digital learning resources.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(8,'Does ACNJ University provide transportation?','Yes, university transportation is available on selected routes.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(9,'Is Wi-Fi available on campus?','Yes, Wi-Fi connectivity is available across major academic and administrative areas of the campus.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(10,'How can I contact ACNJ University?','Students can contact the university through the official contact channels provided on the university website.','General','2026-08-30 11:12:59','2026-08-30 11:12:59'),(11,'What is the duration of MBA?','The Master of Business Administration (MBA) program has a duration of 2 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(12,'What is the duration of B.Com?','The Bachelor of Commerce (B.Com) program has a duration of 3 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(13,'Does ACNJ University have computer laboratories?','Yes, the university has computer laboratories equipped for programming, practical sessions and academic projects.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(14,'When does the admission application period begin?','For the 2026-27 academic session, the admission application period begins in May 2026 for the listed programs.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(15,'Can I ask the chatbot questions about courses?','Yes, the chatbot can answer questions about courses, eligibility, fees, admissions, departments, facilities and other university-related information.','Chatbot','2026-08-30 11:12:59','2026-08-30 11:12:59');
+INSERT INTO `faqs` VALUES (1,'What courses does ACNJ University offer?','ACNJ University offers undergraduate and postgraduate programs in Computer Science, Management, Commerce, Science and Arts and Humanities.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(2,'What is the duration of BCA?','The Bachelor of Computer Applications (BCA) program has a duration of 3 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(3,'What is the eligibility for BCA?','Candidates who have completed 10+2 or an equivalent examination from a recognized board are eligible to apply for BCA.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(4,'How can I apply for admission?','Students can apply through the ACNJ University admission portal by completing the online application form and submitting the required documents.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(5,'What documents are required for admission?','Generally, applicants need their Class 10 and Class 12 certificates, identity proof and passport-size photographs. Additional documents may be required depending on the program.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(6,'Does ACNJ University provide hostel facilities?','Yes, ACNJ University provides hostel facilities for eligible students, subject to availability.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(7,'Does the university have a library?','Yes, ACNJ University has a central library with textbooks, reference materials, journals and digital learning resources.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(8,'Does ACNJ University provide transportation?','Yes, university transportation is available on selected routes.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(9,'Is Wi-Fi available on campus?','Yes, Wi-Fi connectivity is available across major academic and administrative areas of the campus.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(10,'How can I contact ACNJ University?','Students can contact the university through the official contact channels provided on the university website.','General','2026-08-30 11:12:59','2026-08-30 11:12:59'),(11,'What is the duration of MBA?','The Master of Business Administration (MBA) program has a duration of 2 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(12,'What is the duration of B.Com?','The Bachelor of Commerce (B.Com) program has a duration of 3 years.','Courses','2026-08-30 11:12:59','2026-08-30 11:12:59'),(13,'Does ACNJ University have computer laboratories?','Yes, the university has computer laboratories equipped for programming, practical sessions and academic projects.','Facilities','2026-08-30 11:12:59','2026-08-30 11:12:59'),(14,'When does the admission application period begin?','For the 2026-27 academic session, the admission application period begins in May 2026 for the listed programs.','Admissions','2026-08-30 11:12:59','2026-08-30 11:12:59'),(15,'Can I ask the chatbot questions about courses?','Yes, the chatbot can answer questions about courses, eligibility, fees, admissions, departments, facilities and other university-related information.','Chatbot','2026-08-30 11:12:59','2026-08-30 11:12:59'),(16,'Is ragging allowed at ACNJ University?','Ragging is prohibited under the applicable anti-ragging rules. Students should follow the official university policy.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54'),(17,'How can I report ragging?','If you experience or witness ragging, report it to the universitys designated anti-ragging authority or student support office. Use the official reporting procedure and verified contact details.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54'),(18,'What are the consequences of ragging?','Ragging may result in disciplinary action under applicable rules. Refer to the official university policy for the specific penalties.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54'),(19,'Does ACNJ University have an anti-ragging committee?','Please contact the university administration to confirm the current anti-ragging committee details and its members.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54'),(20,'Where can I get anti-ragging contact details?','Contact the university administration or consult its official website for verified anti-ragging helpline numbers and reporting contacts.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54'),(21,'What should I do if I feel unsafe because of ragging?','Move to a safe place and report the incident to the appropriate university authority. If there is immediate danger, contact local emergency services.','Anti-Ragging','2026-10-18 07:13:54','2026-10-18 07:13:54');
 /*!40000 ALTER TABLE `faqs` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -276,6 +278,42 @@ INSERT INTO `fees` VALUES (1,1,60000.00,5000.00,3000.00,2000.00,'2026-27'),(2,2,
 UNLOCK TABLES;
 
 --
+-- Table structure for table `placement_records`
+--
+
+DROP TABLE IF EXISTS `placement_records`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `placement_records` (
+  `placement_id` int NOT NULL AUTO_INCREMENT,
+  `course_id` int NOT NULL,
+  `academic_year` varchar(9) NOT NULL,
+  `eligible_students` int NOT NULL,
+  `students_placed` int NOT NULL,
+  `placement_percentage` decimal(5,2) NOT NULL,
+  `highest_package` decimal(6,2) DEFAULT NULL,
+  `average_package` decimal(6,2) DEFAULT NULL,
+  `lowest_package` decimal(6,2) DEFAULT NULL,
+  `companies_visited` int DEFAULT '0',
+  `internships_count` int DEFAULT '0',
+  `top_recruiters` text,
+  `report_status` enum('Simulated','Verified','Pending Verification') NOT NULL DEFAULT 'Simulated',
+  PRIMARY KEY (`placement_id`),
+  UNIQUE KEY `unique_course_year` (`course_id`,`academic_year`),
+  CONSTRAINT `placement_records_ibfk_1` FOREIGN KEY (`course_id`) REFERENCES `courses` (`course_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `placement_records`
+--
+
+LOCK TABLES `placement_records` WRITE;
+/*!40000 ALTER TABLE `placement_records` DISABLE KEYS */;
+/*!40000 ALTER TABLE `placement_records` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `university_info`
 --
 
@@ -314,4 +352,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-08-31 21:19:53
+-- Dump completed on 2026-10-18 15:09:21
