@@ -1,0 +1,961 @@
+{
+  "academicYear": "2026-27",
+  "feeSchedule": {
+    "semestersPerYear": 2,
+    "sourceNote": "B.Tech CSE semester amounts are calculated from the 2026-27 annual fee record. The same listed rates are used across all eight semesters because year-wise revisions are not provided.",
+    "billingNote": "Admission is included once in Semester 1. Confirm the current payable amount and billing schedule with ACNJ admissions."
+  },
+  "university": {
+    "name": "ACNJ University",
+    "description": "An illustrative university concept for the ACNJ frontend project.",
+    "address": "Raipur, Chhattisgarh, India",
+    "phone": "+91-8986531127",
+    "email": "info@acnjuniversity.edu",
+    "website": "www.acnjuniversity.edu",
+    "established": 2010
+  },
+  "courses": [
+    {
+      "name": "Bachelor of Computer Applications (BCA)",
+      "aliases": [
+        "bca",
+        "computer applications"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Computer Science and Information Technology",
+      "eligibility": "10+2 or equivalent examination from a recognized board.",
+      "description": "An undergraduate program focusing on computer applications, programming, databases and software development.",
+      "subjects": [
+        "Programming Fundamentals",
+        "C Programming",
+        "Data Structures",
+        "Database Management Systems",
+        "Web Development",
+        "Software Engineering"
+      ],
+      "fees": {
+        "tuition": 60000,
+        "admission": 5000,
+        "examination": 3000,
+        "other": 2000
+      }
+    },
+    {
+      "name": "Bachelor of Technology in Computer Science and Engineering (B.Tech CSE)",
+      "aliases": [
+        "b tech cse",
+        "btech cse",
+        "b tech",
+        "btech",
+        "bachelor of technology",
+        "computer science engineering"
+      ],
+      "level": "Undergraduate",
+      "duration": "4 years",
+      "department": "Computer Science and Information Technology",
+      "eligibility": "10+2 with Physics and Mathematics along with other required subjects.",
+      "description": "A technical undergraduate program covering computer science, programming, algorithms, networking and software engineering.",
+      "subjects": [
+        "Programming",
+        "Data Structures and Algorithms",
+        "Database Management Systems",
+        "Operating Systems",
+        "Computer Networks",
+        "Software Engineering",
+        "Artificial Intelligence"
+      ],
+      "fees": {
+        "tuition": 110000,
+        "admission": 7500,
+        "examination": 4000,
+        "other": 3000
+      },
+      "semesterFees": [
+        { "semester": 1, "tuition": 55000, "admission": 7500, "examination": 2000, "other": 1500, "total": 66000 },
+        { "semester": 2, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 3, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 4, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 5, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 6, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 7, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 },
+        { "semester": 8, "tuition": 55000, "admission": 0, "examination": 2000, "other": 1500, "total": 58500 }
+      ],
+      "eightSemesterTotal": 475500
+    },
+    {
+      "name": "Master of Computer Applications (MCA)",
+      "aliases": [
+        "mca",
+        "master of computer applications"
+      ],
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "department": "Computer Science and Information Technology",
+      "eligibility": "Bachelor degree with Mathematics/Computer Applications or equivalent qualification as per university requirements.",
+      "description": "A postgraduate program focusing on advanced computing, software development, databases and information technology.",
+      "subjects": [
+        "Advanced Programming",
+        "Database Systems",
+        "Software Engineering",
+        "Cloud Computing",
+        "Computer Networks",
+        "Artificial Intelligence"
+      ],
+      "fees": {
+        "tuition": 80000,
+        "admission": 6000,
+        "examination": 4000,
+        "other": 2500
+      }
+    },
+    {
+      "name": "Bachelor of Business Administration (BBA)",
+      "aliases": [
+        "bba",
+        "business administration"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Department of Management Studies",
+      "eligibility": "10+2 or equivalent examination from a recognized board.",
+      "description": "An undergraduate management program covering business administration, marketing, finance and organizational management.",
+      "subjects": [
+        "Principles of Management",
+        "Marketing",
+        "Business Communication",
+        "Financial Accounting",
+        "Human Resource Management",
+        "Business Economics"
+      ],
+      "fees": {
+        "tuition": 55000,
+        "admission": 5000,
+        "examination": 3000,
+        "other": 2000
+      }
+    },
+    {
+      "name": "Master of Business Administration (MBA)",
+      "aliases": [
+        "mba",
+        "business administration"
+      ],
+      "level": "Postgraduate",
+      "duration": "2 years",
+      "department": "Department of Management Studies",
+      "eligibility": "Bachelor degree from a recognized university.",
+      "description": "A postgraduate management program designed to develop leadership, managerial and strategic business skills.",
+      "subjects": [
+        "Business Strategy",
+        "Marketing Management",
+        "Financial Management",
+        "Human Resource Management",
+        "Operations",
+        "Business Analytics"
+      ],
+      "fees": {
+        "tuition": 95000,
+        "admission": 7000,
+        "examination": 4000,
+        "other": 3000
+      }
+    },
+    {
+      "name": "Bachelor of Commerce (B.Com)",
+      "aliases": [
+        "b com",
+        "bcom",
+        "commerce"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Department of Commerce",
+      "eligibility": "10+2 or equivalent examination from a recognized board.",
+      "description": "An undergraduate commerce program covering accounting, finance, taxation and business studies.",
+      "subjects": [
+        "Financial Accounting",
+        "Business Law",
+        "Economics",
+        "Taxation",
+        "Auditing",
+        "Corporate Accounting"
+      ],
+      "fees": {
+        "tuition": 45000,
+        "admission": 4500,
+        "examination": 2500,
+        "other": 1500
+      }
+    },
+    {
+      "name": "Bachelor of Science in Mathematics (B.Sc Mathematics)",
+      "aliases": [
+        "b sc mathematics",
+        "bsc mathematics",
+        "bsc maths"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Department of Science",
+      "eligibility": "10+2 with Mathematics from a recognized board.",
+      "description": "An undergraduate program focused on mathematical concepts, analytical reasoning and problem solving.",
+      "subjects": [
+        "Calculus",
+        "Algebra",
+        "Differential Equations",
+        "Probability",
+        "Statistics",
+        "Numerical Methods"
+      ],
+      "fees": {
+        "tuition": 40000,
+        "admission": 4000,
+        "examination": 2500,
+        "other": 1500
+      }
+    },
+    {
+      "name": "Bachelor of Science in Physics (B.Sc Physics)",
+      "aliases": [
+        "b sc physics",
+        "bsc physics"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Department of Science",
+      "eligibility": "10+2 with Physics and Mathematics from a recognized board.",
+      "description": "An undergraduate program covering fundamental and applied concepts of physics.",
+      "subjects": [
+        "Mechanics",
+        "Electricity and Magnetism",
+        "Optics",
+        "Thermodynamics",
+        "Quantum Physics",
+        "Electronics"
+      ],
+      "fees": {
+        "tuition": 45000,
+        "admission": 4000,
+        "examination": 2500,
+        "other": 1500
+      }
+    },
+    {
+      "name": "Bachelor of Arts (B.A.)",
+      "aliases": [
+        "b a",
+        "ba",
+        "bachelor of arts"
+      ],
+      "level": "Undergraduate",
+      "duration": "3 years",
+      "department": "Department of Arts and Humanities",
+      "eligibility": "10+2 or equivalent examination from a recognized board.",
+      "description": "An undergraduate humanities program covering languages, social sciences and related subjects.",
+      "subjects": [
+        "English Literature",
+        "History",
+        "Political Science",
+        "Sociology",
+        "Communication",
+        "Cultural Studies"
+      ],
+      "fees": {
+        "tuition": 40000,
+        "admission": 4000,
+        "examination": 2500,
+        "other": 1500
+      }
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Meera Sharma",
+      "area": "Arts & Humanities",
+      "subjects": [
+        "Humanities",
+        "Culture",
+        "Communication"
+      ]
+    },
+    {
+      "name": "Prof. Ananya Rao",
+      "area": "Student Success",
+      "subjects": [],
+      "role": "Student mentoring; no academic subject is listed on the profile."
+    },
+    {
+      "name": "Dr. Kavya Patel",
+      "area": "Environmental Science",
+      "subjects": [
+        "Environmental Science",
+        "Living Systems"
+      ]
+    },
+    {
+      "name": "Dr. Asha Mehta",
+      "area": "English & Humanities",
+      "subjects": [
+        "English",
+        "Humanities",
+        "Writing"
+      ]
+    },
+    {
+      "name": "Dr. Nisha Verma",
+      "area": "Student Experience",
+      "subjects": [],
+      "role": "Student support; no academic subject is listed on the profile."
+    },
+    {
+      "name": "Prof. Sara Khan",
+      "area": "Computer Science",
+      "subjects": [
+        "Computer Science",
+        "Computing"
+      ]
+    },
+    {
+      "name": "Prof. Riya Sen",
+      "area": "Student Guidance",
+      "subjects": [],
+      "role": "Student guidance; no academic subject is listed on the profile."
+    }
+  ],
+  "placementRecords": [
+    {
+      "course": "Bachelor of Arts (B.A.)",
+      "academicYear": "2025-26",
+      "eligible": 25,
+      "placed": 14,
+      "highestLpa": 5.8,
+      "averageLpa": 3.4,
+      "lowestLpa": 2.2,
+      "companiesVisited": 6,
+      "internships": 10,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Business Administration (BBA)",
+      "academicYear": "2025-26",
+      "eligible": 30,
+      "placed": 21,
+      "highestLpa": 7,
+      "averageLpa": 4.5,
+      "lowestLpa": 2.6,
+      "companiesVisited": 11,
+      "internships": 13,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Commerce (B.Com)",
+      "academicYear": "2025-26",
+      "eligible": 28,
+      "placed": 18,
+      "highestLpa": 6.5,
+      "averageLpa": 3.8,
+      "lowestLpa": 2.3,
+      "companiesVisited": 9,
+      "internships": 12,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Computer Applications (BCA)",
+      "academicYear": "2025-26",
+      "eligible": 40,
+      "placed": 30,
+      "highestLpa": 8.5,
+      "averageLpa": 4.6,
+      "lowestLpa": 2.8,
+      "companiesVisited": 12,
+      "internships": 16,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Mathematics (B.Sc Mathematics)",
+      "academicYear": "2025-26",
+      "eligible": 20,
+      "placed": 12,
+      "highestLpa": 7.2,
+      "averageLpa": 4.1,
+      "lowestLpa": 2.5,
+      "companiesVisited": 8,
+      "internships": 9,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Physics (B.Sc Physics)",
+      "academicYear": "2025-26",
+      "eligible": 18,
+      "placed": 10,
+      "highestLpa": 6.8,
+      "averageLpa": 4,
+      "lowestLpa": 2.5,
+      "companiesVisited": 7,
+      "internships": 8,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Technology in Computer Science and Engineering (B.Tech CSE)",
+      "academicYear": "2025-26",
+      "eligible": 50,
+      "placed": 42,
+      "highestLpa": 12,
+      "averageLpa": 6.2,
+      "lowestLpa": 3,
+      "companiesVisited": 22,
+      "internships": 28,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Business Administration (MBA)",
+      "academicYear": "2025-26",
+      "eligible": 32,
+      "placed": 27,
+      "highestLpa": 12.5,
+      "averageLpa": 7.1,
+      "lowestLpa": 4,
+      "companiesVisited": 18,
+      "internships": 21,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Computer Applications (MCA)",
+      "academicYear": "2025-26",
+      "eligible": 24,
+      "placed": 18,
+      "highestLpa": 9.5,
+      "averageLpa": 5.5,
+      "lowestLpa": 3.4,
+      "companiesVisited": 13,
+      "internships": 14,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Arts (B.A.)",
+      "academicYear": "2024-25",
+      "eligible": 23,
+      "placed": 12,
+      "highestLpa": 5.2,
+      "averageLpa": 3.1,
+      "lowestLpa": 2,
+      "companiesVisited": 6,
+      "internships": 9,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Business Administration (BBA)",
+      "academicYear": "2024-25",
+      "eligible": 28,
+      "placed": 18,
+      "highestLpa": 6.3,
+      "averageLpa": 4,
+      "lowestLpa": 2.3,
+      "companiesVisited": 10,
+      "internships": 12,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Commerce (B.Com)",
+      "academicYear": "2024-25",
+      "eligible": 26,
+      "placed": 16,
+      "highestLpa": 5.9,
+      "averageLpa": 3.4,
+      "lowestLpa": 2.1,
+      "companiesVisited": 8,
+      "internships": 11,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Computer Applications (BCA)",
+      "academicYear": "2024-25",
+      "eligible": 37,
+      "placed": 26,
+      "highestLpa": 7.7,
+      "averageLpa": 4.1,
+      "lowestLpa": 2.5,
+      "companiesVisited": 11,
+      "internships": 15,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Mathematics (B.Sc Mathematics)",
+      "academicYear": "2024-25",
+      "eligible": 18,
+      "placed": 10,
+      "highestLpa": 6.5,
+      "averageLpa": 3.7,
+      "lowestLpa": 2.3,
+      "companiesVisited": 7,
+      "internships": 8,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Physics (B.Sc Physics)",
+      "academicYear": "2024-25",
+      "eligible": 17,
+      "placed": 9,
+      "highestLpa": 6.1,
+      "averageLpa": 3.6,
+      "lowestLpa": 2.3,
+      "companiesVisited": 6,
+      "internships": 7,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Technology in Computer Science and Engineering (B.Tech CSE)",
+      "academicYear": "2024-25",
+      "eligible": 46,
+      "placed": 37,
+      "highestLpa": 10.8,
+      "averageLpa": 5.6,
+      "lowestLpa": 2.7,
+      "companiesVisited": 20,
+      "internships": 26,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Business Administration (MBA)",
+      "academicYear": "2024-25",
+      "eligible": 29,
+      "placed": 23,
+      "highestLpa": 11.3,
+      "averageLpa": 6.4,
+      "lowestLpa": 3.6,
+      "companiesVisited": 17,
+      "internships": 19,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Computer Applications (MCA)",
+      "academicYear": "2024-25",
+      "eligible": 22,
+      "placed": 16,
+      "highestLpa": 8.6,
+      "averageLpa": 5,
+      "lowestLpa": 3.1,
+      "companiesVisited": 12,
+      "internships": 13,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Arts (B.A.)",
+      "academicYear": "2023-24",
+      "eligible": 21,
+      "placed": 10,
+      "highestLpa": 4.6,
+      "averageLpa": 2.7,
+      "lowestLpa": 1.8,
+      "companiesVisited": 5,
+      "internships": 8,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Business Administration (BBA)",
+      "academicYear": "2023-24",
+      "eligible": 25,
+      "placed": 16,
+      "highestLpa": 5.6,
+      "averageLpa": 3.6,
+      "lowestLpa": 2.1,
+      "companiesVisited": 9,
+      "internships": 11,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Commerce (B.Com)",
+      "academicYear": "2023-24",
+      "eligible": 24,
+      "placed": 14,
+      "highestLpa": 5.2,
+      "averageLpa": 3,
+      "lowestLpa": 1.8,
+      "companiesVisited": 8,
+      "internships": 10,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Computer Applications (BCA)",
+      "academicYear": "2023-24",
+      "eligible": 34,
+      "placed": 23,
+      "highestLpa": 6.8,
+      "averageLpa": 3.7,
+      "lowestLpa": 2.2,
+      "companiesVisited": 10,
+      "internships": 13,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Mathematics (B.Sc Mathematics)",
+      "academicYear": "2023-24",
+      "eligible": 17,
+      "placed": 9,
+      "highestLpa": 5.8,
+      "averageLpa": 3.3,
+      "lowestLpa": 2,
+      "companiesVisited": 7,
+      "internships": 8,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Physics (B.Sc Physics)",
+      "academicYear": "2023-24",
+      "eligible": 15,
+      "placed": 7,
+      "highestLpa": 5.4,
+      "averageLpa": 3.2,
+      "lowestLpa": 2,
+      "companiesVisited": 6,
+      "internships": 7,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Technology in Computer Science and Engineering (B.Tech CSE)",
+      "academicYear": "2023-24",
+      "eligible": 42,
+      "placed": 32,
+      "highestLpa": 9.6,
+      "averageLpa": 5,
+      "lowestLpa": 2.4,
+      "companiesVisited": 18,
+      "internships": 24,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Business Administration (MBA)",
+      "academicYear": "2023-24",
+      "eligible": 27,
+      "placed": 21,
+      "highestLpa": 10,
+      "averageLpa": 5.7,
+      "lowestLpa": 3.2,
+      "companiesVisited": 15,
+      "internships": 18,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Computer Applications (MCA)",
+      "academicYear": "2023-24",
+      "eligible": 20,
+      "placed": 13,
+      "highestLpa": 7.6,
+      "averageLpa": 4.4,
+      "lowestLpa": 2.7,
+      "companiesVisited": 11,
+      "internships": 12,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Arts (B.A.)",
+      "academicYear": "2022-23",
+      "eligible": 19,
+      "placed": 8,
+      "highestLpa": 4.1,
+      "averageLpa": 2.4,
+      "lowestLpa": 1.5,
+      "companiesVisited": 5,
+      "internships": 8,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Business Administration (BBA)",
+      "academicYear": "2022-23",
+      "eligible": 23,
+      "placed": 13,
+      "highestLpa": 4.9,
+      "averageLpa": 3.1,
+      "lowestLpa": 1.8,
+      "companiesVisited": 8,
+      "internships": 10,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Commerce (B.Com)",
+      "academicYear": "2022-23",
+      "eligible": 21,
+      "placed": 11,
+      "highestLpa": 4.5,
+      "averageLpa": 2.7,
+      "lowestLpa": 1.6,
+      "companiesVisited": 7,
+      "internships": 9,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Computer Applications (BCA)",
+      "academicYear": "2022-23",
+      "eligible": 30,
+      "placed": 19,
+      "highestLpa": 5.9,
+      "averageLpa": 3.2,
+      "lowestLpa": 2,
+      "companiesVisited": 9,
+      "internships": 12,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Mathematics (B.Sc Mathematics)",
+      "academicYear": "2022-23",
+      "eligible": 15,
+      "placed": 7,
+      "highestLpa": 5,
+      "averageLpa": 2.9,
+      "lowestLpa": 1.8,
+      "companiesVisited": 6,
+      "internships": 7,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Science in Physics (B.Sc Physics)",
+      "academicYear": "2022-23",
+      "eligible": 14,
+      "placed": 6,
+      "highestLpa": 4.8,
+      "averageLpa": 2.8,
+      "lowestLpa": 1.8,
+      "companiesVisited": 5,
+      "internships": 6,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Bachelor of Technology in Computer Science and Engineering (B.Tech CSE)",
+      "academicYear": "2022-23",
+      "eligible": 38,
+      "placed": 27,
+      "highestLpa": 8.4,
+      "averageLpa": 4.3,
+      "lowestLpa": 2.1,
+      "companiesVisited": 17,
+      "internships": 21,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Business Administration (MBA)",
+      "academicYear": "2022-23",
+      "eligible": 24,
+      "placed": 17,
+      "highestLpa": 8.8,
+      "averageLpa": 5,
+      "lowestLpa": 2.8,
+      "companiesVisited": 14,
+      "internships": 16,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    },
+    {
+      "course": "Master of Computer Applications (MCA)",
+      "academicYear": "2022-23",
+      "eligible": 18,
+      "placed": 11,
+      "highestLpa": 6.6,
+      "averageLpa": 3.8,
+      "lowestLpa": 2.4,
+      "companiesVisited": 10,
+      "internships": 11,
+      "topRecruiters": [],
+      "reportStatus": "Simulated"
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Central Library",
+      "location": "Academic Block",
+      "detail": "Textbooks, reference materials, journals and digital learning resources."
+    },
+    {
+      "name": "Computer Laboratories",
+      "location": "Computer Science Block",
+      "detail": "Programming practicals and academic projects."
+    },
+    {
+      "name": "University Hostel",
+      "location": "Residential Campus",
+      "detail": "Available for eligible students, subject to availability."
+    },
+    {
+      "name": "Sports Complex",
+      "location": "Sports Campus",
+      "detail": "Indoor and outdoor sports and recreation."
+    },
+    {
+      "name": "Cafeteria",
+      "location": "Main Campus",
+      "detail": "Food and refreshments for students and staff."
+    },
+    {
+      "name": "Transportation",
+      "location": "Selected city routes",
+      "detail": "University transport service on selected routes."
+    },
+    {
+      "name": "Wi-Fi Campus",
+      "location": "University Campus",
+      "detail": "Connectivity across major academic and administrative areas."
+    },
+    {
+      "name": "Science Laboratories",
+      "location": "Science Block",
+      "detail": "Practical learning in physics, chemistry and related subjects."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What courses does ACNJ University offer?",
+      "answer": "Undergraduate and postgraduate programs in Computer Science, Management, Commerce, Science, Arts and Humanities.",
+      "category": "Courses"
+    },
+    {
+      "question": "What is the duration of BCA?",
+      "answer": "BCA is 3 years.",
+      "category": "Courses"
+    },
+    {
+      "question": "What is the eligibility for BCA?",
+      "answer": "10+2 or an equivalent examination from a recognized board.",
+      "category": "Admissions"
+    },
+    {
+      "question": "How can I apply for admission?",
+      "answer": "Apply through the ACNJ University admission portal and submit the required documents.",
+      "category": "Admissions"
+    },
+    {
+      "question": "What documents are required?",
+      "answer": "Class 10 and 12 certificates, identity proof and passport-size photographs. Graduates may need graduation certificates and marksheets.",
+      "category": "Admissions"
+    },
+    {
+      "question": "Does ACNJ provide hostel facilities?",
+      "answer": "Hostel facilities are listed for eligible students, subject to availability.",
+      "category": "Facilities"
+    },
+    {
+      "question": "Does the university have a library?",
+      "answer": "The Central Library has textbooks, references, journals and digital learning resources.",
+      "category": "Facilities"
+    },
+    {
+      "question": "Does ACNJ provide transportation?",
+      "answer": "University transport is listed for selected routes.",
+      "category": "Facilities"
+    },
+    {
+      "question": "Is Wi-Fi available on campus?",
+      "answer": "Wi-Fi is listed across major academic and administrative areas.",
+      "category": "Facilities"
+    },
+    {
+      "question": "How can I contact ACNJ University?",
+      "answer": "The project database lists +91-8986531127 and info@acnjuniversity.edu. Verify these illustrative contact details before use.",
+      "category": "General"
+    },
+    {
+      "question": "What is the duration of MBA?",
+      "answer": "MBA is 2 years.",
+      "category": "Courses"
+    },
+    {
+      "question": "What is the duration of B.Com?",
+      "answer": "B.Com is 3 years.",
+      "category": "Courses"
+    },
+    {
+      "question": "Does ACNJ have computer laboratories?",
+      "answer": "Computer laboratories are listed for programming practicals and academic projects.",
+      "category": "Facilities"
+    },
+    {
+      "question": "When does the admission application period begin?",
+      "answer": "The saved 2026-27 database lists applications beginning in May 2026. Those dates may have passed; confirm the current intake.",
+      "category": "Admissions"
+    },
+    {
+      "question": "What can the chatbot answer?",
+      "answer": "The enquiry guide can answer from the local course, eligibility, fee, admissions, department, campus and placement data included in this project.",
+      "category": "Chatbot"
+    },
+    {
+      "question": "Is ragging allowed?",
+      "answer": "Ragging is prohibited under applicable rules. Refer to the university policy and verified authorities for guidance.",
+      "category": "Anti-Ragging"
+    },
+    {
+      "question": "How can I report ragging?",
+      "answer": "Report it to the designated university authority or student-support office using verified contact details.",
+      "category": "Anti-Ragging"
+    },
+    {
+      "question": "What are consequences of ragging?",
+      "answer": "Disciplinary action may apply under applicable rules. The specific penalties are not included in this dataset.",
+      "category": "Anti-Ragging"
+    },
+    {
+      "question": "Does ACNJ have an anti-ragging committee?",
+      "answer": "Committee names and details are not stored; confirm them with university administration.",
+      "category": "Anti-Ragging"
+    },
+    {
+      "question": "Where can I get anti-ragging contact details?",
+      "answer": "Contact university administration for verified anti-ragging reporting contacts; none are stored in this project data.",
+      "category": "Anti-Ragging"
+    },
+    {
+      "question": "What should I do if I feel unsafe because of ragging?",
+      "answer": "Move to a safe place, report it to the appropriate authority, and contact local emergency services if there is immediate danger.",
+      "category": "Anti-Ragging"
+    }
+  ],
+  "departments": [
+    "Computer Science and Information Technology",
+    "Department of Management Studies",
+    "Department of Commerce",
+    "Department of Science",
+    "Department of Arts and Humanities"
+  ],
+  "admissions": {
+    "steps": "Complete the online application form through the ACNJ University admission portal and submit the required documents. Selection is based on eligibility, university criteria and seat availability.",
+    "documents": "Class 10 certificate, Class 12 certificate, identity proof and passport-size photographs. Graduates should also provide their graduation certificate and marksheets. Additional documents may be required by programme.",
+    "note": "The saved database contains 2026-27 application dates, which may no longer be current. Confirm the active intake dates with admissions."
+  },
+  "contact": {
+    "phone": "+91-8986531127",
+    "email": "info@acnjuniversity.edu"
+  }
+}

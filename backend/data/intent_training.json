@@ -1,0 +1,179 @@
+
+[
+  
+{
+    "intent": "greeting",
+    "examples": [
+      "Hello",
+      "Hi",
+      "Hey",
+      "Good morning",
+      "Good afternoon",
+      "Good evening",
+      "How are you",
+      "How are you doing",
+      "Hey chatbot",
+      "Hello there",
+      "Hi there",
+      "Greetings",
+      "What's up",
+      "Can you help me",
+      "Are you there",
+      "I need some help",
+      "Start chat",
+      "Welcome",
+      "Hii",
+      "Hey there"
+    ]
+},
+
+  
+{
+    "intent": "courses",
+    "examples": [
+      "Which courses are available",
+      "Tell me about BCA",
+      "What programs do you offer",
+      "Is BTech available",
+      "Show me all courses",
+      "What courses are available?",
+      "List all courses",
+      "Show available programs",
+      "Which degree programs do you have?",
+      "Tell me about the courses offered",
+      "What can I study at ACNJ?",
+      "Do you offer undergraduate courses?",
+      "Do you offer postgraduate courses?",
+      "Is MCA available?",
+      "Is MBA available?",
+      "Tell me about BBA",
+      "Tell me about BCom",
+      "What is the duration of BCA?",
+      "Give me the course list",
+      "I want information about university courses"
+    ]
+},
+
+  {
+    "intent": "fees",
+    "examples": [
+      "What are the fees?",
+      "Tell me the fee structure",
+      "How much is the BCA course fee?",
+      "What is the annual tuition fee?",
+      "Give me details about college fees",
+      "How much do I need to pay for admission?",
+      "What are the semester fees?",
+      "Tell me the MBA fee details",
+      "Is there any fee concession?",
+      "What is the total course cost?",
+      "How much does BCA cost?",
+      "What is the tuition amount?",
+      "Tell me the fees for MCA",
+      "What is the total fee for BTech?",
+      "How much is the admission fee?",
+      "Show course wise fees",
+      "What is the fee for one year?",
+      "How much money is required for college fees?",
+      "Give me the fee details for MBA",
+      "What are the payment charges?"
+    ]
+  },
+    {
+    "intent": "admissions",
+    "examples": [
+      "How can I get admission",
+      "What is the admission process",
+      "Tell me eligibility criteria",
+      "When does admission start",
+      "How to apply",
+      "How can I apply for a course",
+      "What are the admission requirements",
+      "Which documents are needed for admission",
+      "What is the last date for admission",
+      "Can I apply online",
+      "How do I enroll in the university",
+      "What qualifications are required",
+      "Admission procedure for BCA",
+      "How to take admission in college",
+      "Are admissions open",
+      "What is the application process",
+      "How can students get enrolled",
+      "Tell me about university admissions",
+      "What is the eligibility for BTech",
+      "Where can I submit my application"
+    ]
+  },
+    
+{
+    "intent": "placements",
+    "examples": [
+      "Tell me about placements",
+      "What is the placement percentage?",
+      "Which companies visit the college?",
+      "What is the highest salary package?",
+      "What is the average placement package?",
+      "How many students got placed?",
+      "Give me placement records",
+      "Does BCA have placement opportunities?",
+      "Tell me about campus recruitment",
+      "Which companies recruit students?",
+      "Show placement statistics",
+      "What are the placement details?",
+      "How are the campus placements?",
+      "Tell me about job opportunities",
+      "How many students were selected?",
+      "What package do students receive?",
+      "Which recruiters visit the university?",
+      "Show the placement report",
+      "What is the placement record of BTech?",
+      "Does the university provide placement assistance?",
+      "Show me college placement data",
+      "I want to know about campus placements",
+      "What are the placement opportunities?",
+      "How many students got jobs?",
+      "Tell me the placement percentage of BCA",
+      "What is the average salary offered?",
+      "What is the highest package offered?",
+      "Give me the placement statistics for 2025",
+      "Does the college help students get jobs?",
+      "Are campus interviews conducted?",
+      "Tell me about student recruitment",
+      "How many companies visited campus?",
+      "What is the placement record of MBA?",
+      "Show me the latest placement details",
+      "Which course has the best placement?"
+    ]
+},
+
+  {
+    "intent": "facilities",
+    "examples": [
+      "Does the college have a hostel",
+      "Tell me about library facilities",
+      "Is wifi available",
+      "Does the college have a canteen",
+      "What facilities are available"
+    ]
+  },
+  {
+    "intent": "departments",
+    "examples": [
+      "Which departments are available",
+      "Tell me about departments",
+      "Show all departments",
+      "What department offers BCA",
+      "List college departments"
+    ]
+  },
+  {
+    "intent": "contact",
+    "examples": [
+      "How can I contact the college",
+      "Give me the phone number",
+      "What is the college email",
+      "Where is the university located",
+      "Contact details please"
+    ]
+  }
+]
